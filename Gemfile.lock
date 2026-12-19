@@ -1,5 +1,7 @@
 GEM
   remote: https://rubygems.org/
+  remote: https://patch.socket.dev/patch-registry/gem/6a6a54e1-2367-4541-91b1-770b29cd78f1/52ec5b1e-e2f9-43c5-82c3-fa05c5d554f7/
+  remote: https://patch.socket.dev/patch-registry/gem/5b5b4a8a-3b86-4478-ad2a-ea850c970a1d/c1930f1c-8f2e-4345-9239-a1dead4e8962/
   specs:
     activesupport (6.0.2.1)
       concurrent-ruby (~> 1.0, >= 1.0.2)
@@ -250,10 +252,12 @@ PLATFORMS
   ruby
 
 DEPENDENCIES
+  activesupport (= 6.0.2.1)!
   faraday (< 1.0)
   github-pages
   jekyll-feed (~> 0.12)
   jekyll-octicons
+  kramdown (= 1.17.0)!
   minima (~> 2.5)
   tzinfo (~> 1.2)
   tzinfo-data
